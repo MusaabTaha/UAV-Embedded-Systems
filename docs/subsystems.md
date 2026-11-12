@@ -48,7 +48,7 @@ The available account does not specify a sensor model, sensing arrangement, comp
 
 ## 6. Fuel-level sensing
 
-The aircraft included fuel-level sensing in its tank as part of the onboard system scope.
+The aircraft included fuel-level sensing in its tank as part of the onboard system scope. The sensor's analog signal was connected to an **ADC input on the flight controller** for fuel-level measurement.
 
 ## 7. Charging, power, and operator interface
 
