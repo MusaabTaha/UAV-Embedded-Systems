@@ -1,7 +1,7 @@
 # UAV Embedded Systems & Flight Control Integration
 
 <p align="center">
-  <b>Electronics, embedded software, and flight-control integration for a 7 m V-tail UAV</b><br>
+  <b>Electronics, embedded software, and flight-control integration for a 7 m V-tail cloud-seeding UAV</b><br>
   Team leadership from stakeholder requirements to flight testing and long-term deployment
 </p>
 
@@ -15,7 +15,7 @@
 
 ## Overview
 
-This project documents my work as **Team Lead for Electronics, Embedded Systems, Software, and Flight-Control Systems** on a fixed-wing agricultural UAV with a **7 m wingspan, 5 m overall length, V-tail, and 250 kg maximum takeoff weight**.
+This project documents my work as **Team Lead for Electronics, Embedded Systems, Software, and Flight-Control Systems** on a fixed-wing cloud-seeding UAV with a **7 m wingspan, 5 m overall length, V-tail, and 250 kg maximum takeoff weight**.
 
 I built and integrated the aircraft's electronic and embedded systems around a **Pixhawk flight controller running customized ArduPilot firmware**. My work covered flight-surface actuation, a custom engine-ECU driver, an RTOS-based hydraulic-brake controller, airspeed sensing, and the aircraft's power and operator interfaces.
 
@@ -63,7 +63,7 @@ These requirements summarize the engineering scope described in the project acco
 
 | Item | Configuration |
 |---|---|
-| Aircraft type | Fixed-wing agricultural UAV |
+| Aircraft type | Fixed-wing cloud-seeding UAV |
 | Wingspan | 7 m |
 | Overall length | 5 m |
 | Maximum takeoff weight | 250 kg |
@@ -239,7 +239,7 @@ This case study describes my electronic and embedded-system responsibilities wit
 
 ## Project Goal
 
-Demonstrate end-to-end ownership of **embedded software and electronic-system integration on a deployed fixed-wing UAV**, combining hands-on development, technical leadership, interdisciplinary collaboration, validation, and flight testing.
+Demonstrate end-to-end ownership of **embedded software and electronic-system integration on a deployed fixed-wing cloud-seeding UAV**, combining hands-on development, technical leadership, interdisciplinary collaboration, validation, and flight testing.
 
 ---
 
