@@ -16,6 +16,7 @@ The aircraft used Pixhawk hardware with customized ArduPilot firmware as its cen
 | Flight controller to brake controller | Command output | Not specified | Brake request from the autopilot |
 | Brake controller to hydraulic pump | Actuation output | Not specified | Pump control for braking |
 | Airspeed sensing to flight-control system | Measurement input | Not specified | Airspeed information for the high-altitude use case |
+| Tank fuel-level sensor to flight controller | Measurement input | Flight-controller ADC input | Analog fuel-level measurement |
 
 The servo count is approximate. A channel-by-channel allocation and the fitted actuator models have not been supplied.
 
@@ -27,7 +28,7 @@ These functions are shown as part of the aircraft's electrical-system scope. The
 
 ## Fuel monitoring
 
-A fuel-level sensing system was fitted in the aircraft tank. Its signal interface, display path, and connection to the autopilot have not been specified.
+A fuel-level sensing system was fitted in the aircraft tank. Its analog signal was connected to an ADC input on the Pixhawk flight controller for fuel-level measurement.
 
 ## Software ownership boundaries
 
