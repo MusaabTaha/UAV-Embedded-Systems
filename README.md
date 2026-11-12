@@ -49,7 +49,7 @@ The following summarizes the project's functional scope.
 | SYS-03 | Exchange throttle commands and engine data with the Zanzottera ECU | Engine integration |
 | SYS-04 | Actuate hydraulic braking in response to flight-controller commands | Braking |
 | SYS-05 | Provide reliable airspeed sensing for high-altitude operation | Air data |
-| SYS-06 | Include fuel-level sensing in the aircraft tank | Fuel monitoring |
+| SYS-06 | Read the tank fuel-level signal through a flight-controller ADC input | Fuel monitoring |
 | SYS-07 | Support engine charging, onboard-battery operation, and ground-power selection | Power and operator interface |
 | SYS-08 | Carry the integrated systems through validation, flight testing, and deployment | System lifecycle |
 
@@ -83,7 +83,7 @@ These requirements summarize the engineering scope described in the project acco
 | Brake controller | Microcontroller-based embedded controller running an RTOS |
 | Brake actuation | Hydraulic pump controlled from flight-controller brake requests |
 | Air data | Airspeed-sensing subsystem developed for high-altitude measurement |
-| Fuel monitoring | Tank fuel-level sensing |
+| Fuel monitoring | Tank fuel-level sensing through a flight-controller ADC input |
 | Power | Engine charging of the onboard battery, battery operation, and ground power |
 | Operator interface | External panel with switches and buttons for power operation and selection |
 
@@ -97,7 +97,7 @@ The electronic architecture combined an existing flight-control platform with cu
 
 ![Functional architecture of the aircraft's embedded systems](assets/system-architecture.svg)
 
-The diagram shows functional relationships. It does not specify connector wiring or electrical interface circuits. Fuel-level sensing is shown as an aircraft subsystem; its connection to the autopilot has not been specified.
+The diagram shows functional relationships. It does not specify connector wiring or electrical interface circuits. The tank fuel-level sensor is connected to an ADC input on the flight controller.
 
 See [system architecture](docs/system-architecture.md) for the interface overview and [subsystems](docs/subsystems.md) for the contribution breakdown.
 
@@ -112,6 +112,7 @@ See [system architecture](docs/system-architecture.md) for the interface overvie
 | Custom engine-ECU driver | Handle the aircraft's throttle-command and engine-data communication through the ECU |
 | Brake-controller firmware | Receive brake requests from the flight controller and control hydraulic-pump actuation using an RTOS-based MCU system |
 | Airspeed sensing | Develop the airspeed-measurement subsystem for the aircraft's high-altitude use case |
+| Fuel-level sensing | Acquire the tank fuel-level signal through an ADC input on the flight controller |
 
 The custom ECU driver was developed within the ArduPilot integration work. The hydraulic-brake controller was a separate embedded subsystem.
 
@@ -137,6 +138,10 @@ I designed a **microcontroller-based controller running an RTOS** for the hydrau
 
 I developed the aircraft's airspeed-sensing subsystem with reliable high-altitude measurement as a design objective.
 
+### Fuel-level sensing
+
+The tank fuel-level sensor was connected to an **ADC input on the flight controller**, providing an analog fuel-level measurement to the onboard system.
+
 ---
 
 ## 6. System Communication Flow
@@ -149,6 +154,7 @@ I developed the aircraft's airspeed-sensing subsystem with reliable high-altitud
 | Pixhawk / ArduPilot | Embedded brake controller | Brake request | Command interface not specified |
 | Embedded brake controller | Hydraulic pump | Brake actuation | Pump-drive interface not specified |
 | Airspeed-sensing subsystem | Flight-control system | Airspeed measurement | Sensor interface not specified |
+| Tank fuel-level sensor | Pixhawk / ArduPilot | Analog fuel-level signal | Flight-controller ADC input |
 
 See the [architecture notes](docs/system-architecture.md) for the subsystem boundaries.
 
@@ -165,7 +171,7 @@ This is a retrospective account of work performed on the aircraft programme.
 | Zanzottera ECU | Developed the ArduPilot engine driver from scratch |
 | Hydraulic braking | Designed the RTOS-based MCU controller and integrated brake-command actuation |
 | Airspeed | Developed the sensing subsystem for the high-altitude use case |
-| Fuel-level sensing | Included in the aircraft's onboard subsystem scope |
+| Fuel-level sensing | Tank sensor connected to a flight-controller ADC input |
 | Power and charging | Integrated within the aircraft's electrical-system scope |
 | External operator panel | Designed the switches-and-buttons interface for power operation and selection |
 | Lifecycle | Owned development, integration, testing, validation, flight testing, and long-term deployment |
