@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1060" viewBox="0 0 1480 1060" role="img" aria-labelledby="title desc">
 <title id="title">UAV embedded-system functional architecture</title>
-<desc id="desc">Pixhawk with customized ArduPilot firmware integrates airspeed measurements, approximately eight Volz servos over RS-485, a Zanzottera ECU over RS-232, and an RTOS-based hydraulic-brake controller. Fuel monitoring and power-panel functions are shown as additional aircraft systems.</desc>
+<desc id="desc">Pixhawk with customized ArduPilot firmware integrates airspeed measurements, tank fuel-level sensing through a flight-controller ADC input, approximately eight Volz servos over RS-485, a Zanzottera ECU over RS-232, and an RTOS-based hydraulic-brake controller. Power-panel functions are shown as additional aircraft systems.</desc>
 <rect x="0" y="0" width="1480" height="1060" rx="0" fill="#F7FAFC" stroke="none" stroke-width="0"/>
 <rect x="0" y="0" width="1480" height="152" rx="0" fill="#203C4D" stroke="none" stroke-width="0"/>
 <text x="48" y="66" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start">UAV EMBEDDED SYSTEMS</text>
@@ -13,8 +13,7 @@
 <rect x="48" y="460" width="340" height="132" rx="12" fill="white" stroke="#C9DAE2" stroke-width="2"/>
 <text x="72" y="491" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">FUEL MONITORING</text>
 <text x="72" y="532" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Fuel-level sensing</text>
-<text x="72" y="568" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Tank measurement subsystem</text>
-<text x="48" y="622" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Autopilot connection unspecified</text>
+<text x="72" y="568" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Analog fuel-level signal</text>
 <rect x="530" y="280" width="350" height="492" rx="12" fill="#FFFFFF" stroke="#267B8C" stroke-width="3"/>
 <rect x="551" y="301" width="308" height="36" rx="6" fill="#EAF3F6" stroke="none" stroke-width="0"/>
 <text x="705" y="325" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">FLIGHT-CONTROL PLATFORM</text>
@@ -24,6 +23,7 @@
 <text x="565" y="510" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Platform integration</text>
 <text x="565" y="550" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Custom engine-ECU driver</text>
 <text x="565" y="590" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Subsystem coordination</text>
+<text x="565" y="630" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">ADC fuel-level input</text>
 <text x="565" y="731" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">Team lead: Musaab Taha</text>
 <rect x="1040" y="280" width="392" height="132" rx="12" fill="white" stroke="#C9DAE2" stroke-width="2"/>
 <text x="1064" y="311" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">FLIGHT-SURFACE ACTUATION</text>
@@ -40,6 +40,9 @@
 <line x1="388" y1="346" x2="530" y2="346" stroke="#267B8C" stroke-width="3"/>
 <polygon points="530,346 520,341 520,351" fill="#267B8C"/>
 <text x="459.0" y="332" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Airspeed</text>
+<line x1="388" y1="526" x2="530" y2="526" stroke="#267B8C" stroke-width="3"/>
+<polygon points="530,526 520,521 520,531" fill="#267B8C"/>
+<text x="459.0" y="512" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">ADC input</text>
 <line x1="880" y1="346" x2="1040" y2="346" stroke="#267B8C" stroke-width="3"/>
 <polygon points="1040,346 1030,341 1030,351" fill="#267B8C"/>
 <text x="960.0" y="332" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Volz / RS-485</text>
