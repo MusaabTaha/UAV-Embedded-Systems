@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1060" viewBox="0 0 1480 1060" role="img" aria-labelledby="title desc">
+<title id="title">UAV embedded-system functional architecture</title>
+<desc id="desc">Pixhawk with customized ArduPilot firmware integrates airspeed measurements, approximately eight Volz servos over RS-485, a Zanzottera ECU over RS-232, and an RTOS-based hydraulic-brake controller. Fuel monitoring and power-panel functions are shown as additional aircraft systems.</desc>
+<rect x="0" y="0" width="1480" height="1060" rx="0" fill="#F7FAFC" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="1480" height="152" rx="0" fill="#203C4D" stroke="none" stroke-width="0"/>
+<text x="48" y="66" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700" text-anchor="start">UAV EMBEDDED SYSTEMS</text>
+<text x="48" y="111" fill="#D4E4EC" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start">7 m wingspan  /  5 m length  /  250 kg MTOW  /  V-tail</text>
+<text x="48" y="212" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start">FUNCTIONAL CONTROL AND MEASUREMENT INTERFACES</text>
+<rect x="48" y="280" width="340" height="132" rx="12" fill="white" stroke="#C9DAE2" stroke-width="2"/>
+<text x="72" y="311" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">AIR DATA</text>
+<text x="72" y="352" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Airspeed sensing</text>
+<text x="72" y="388" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">High-altitude measurement</text>
+<rect x="48" y="460" width="340" height="132" rx="12" fill="white" stroke="#C9DAE2" stroke-width="2"/>
+<text x="72" y="491" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">FUEL MONITORING</text>
+<text x="72" y="532" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Fuel-level sensing</text>
+<text x="72" y="568" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Tank measurement subsystem</text>
+<text x="48" y="622" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Autopilot connection unspecified</text>
+<rect x="530" y="280" width="350" height="492" rx="12" fill="#FFFFFF" stroke="#267B8C" stroke-width="3"/>
+<rect x="551" y="301" width="308" height="36" rx="6" fill="#EAF3F6" stroke="none" stroke-width="0"/>
+<text x="705" y="325" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">FLIGHT-CONTROL PLATFORM</text>
+<text x="565" y="397" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="37" font-weight="700" text-anchor="start">Pixhawk</text>
+<text x="565" y="438" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Custom ArduPilot firmware</text>
+<line x1="565" y1="463" x2="845" y2="463" stroke="#C9DAE2" stroke-width="2"/>
+<text x="565" y="510" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Platform integration</text>
+<text x="565" y="550" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Custom engine-ECU driver</text>
+<text x="565" y="590" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start">Subsystem coordination</text>
+<text x="565" y="731" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">Team lead: Musaab Taha</text>
+<rect x="1040" y="280" width="392" height="132" rx="12" fill="white" stroke="#C9DAE2" stroke-width="2"/>
+<text x="1064" y="311" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">FLIGHT-SURFACE ACTUATION</text>
+<text x="1064" y="352" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">~8 Volz servos</text>
+<text x="1064" y="388" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Flaps / ailerons / V-tail</text>
+<rect x="1040" y="460" width="392" height="132" rx="12" fill="white" stroke="#C9DAE2" stroke-width="2"/>
+<text x="1064" y="491" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">ENGINE INTEGRATION</text>
+<text x="1064" y="532" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">Zanzottera ECU</text>
+<text x="1064" y="568" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Throttle commands / engine data</text>
+<rect x="1040" y="640" width="392" height="132" rx="12" fill="white" stroke="#C9DAE2" stroke-width="2"/>
+<text x="1064" y="671" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">HYDRAULIC BRAKING</text>
+<text x="1064" y="712" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start">MCU + RTOS controller</text>
+<text x="1064" y="748" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Hydraulic pump actuation</text>
+<line x1="388" y1="346" x2="530" y2="346" stroke="#267B8C" stroke-width="3"/>
+<polygon points="530,346 520,341 520,351" fill="#267B8C"/>
+<text x="459.0" y="332" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Airspeed</text>
+<line x1="880" y1="346" x2="1040" y2="346" stroke="#267B8C" stroke-width="3"/>
+<polygon points="1040,346 1030,341 1030,351" fill="#267B8C"/>
+<text x="960.0" y="332" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Volz / RS-485</text>
+<line x1="880" y1="526" x2="1040" y2="526" stroke="#267B8C" stroke-width="3"/>
+<polygon points="1040,526 1030,521 1030,531" fill="#267B8C"/>
+<polygon points="880,526 890,521 890,531" fill="#267B8C"/>
+<text x="960.0" y="512" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">RS-232</text>
+<line x1="880" y1="706" x2="1040" y2="706" stroke="#267B8C" stroke-width="3"/>
+<polygon points="1040,706 1030,701 1030,711" fill="#267B8C"/>
+<text x="960.0" y="692" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle">Brake request</text>
+<rect x="48" y="834" width="1384" height="143" rx="12" fill="#FFFFFF" stroke="#C9DAE2" stroke-width="2"/>
+<text x="74" y="867" fill="#267B8C" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">POWER AND OPERATOR INTERFACE</text>
+<text x="74" y="914" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Engine charging</text>
+<text x="407" y="914" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Onboard battery</text>
+<text x="740" y="914" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Ground power</text>
+<text x="1073" y="914" fill="#203C4D" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">External operator panel</text>
+<line x1="382" y1="885" x2="382" y2="926" stroke="#C9DAE2" stroke-width="2"/>
+<line x1="715" y1="885" x2="715" y2="926" stroke="#C9DAE2" stroke-width="2"/>
+<line x1="1048" y1="885" x2="1048" y2="926" stroke="#C9DAE2" stroke-width="2"/>
+<text x="74" y="953" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">External switches and buttons for power operation and source selection.</text>
+<text x="48" y="1025" fill="#607784" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Functional overview of the reported system; electrical wiring and hardware variants are unspecified.</text>
+</svg>
